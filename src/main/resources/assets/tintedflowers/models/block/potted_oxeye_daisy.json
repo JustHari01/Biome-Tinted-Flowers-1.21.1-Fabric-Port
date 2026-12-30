@@ -1,0 +1,7 @@
+{
+  "parent": "tintedflowers:block/potted_layers",
+  "textures": {
+    "cross": "tintedflowers:block/oxeye_daisy_flower",
+    "tint": "tintedflowers:block/oxeye_daisy_tint"
+  }
+}

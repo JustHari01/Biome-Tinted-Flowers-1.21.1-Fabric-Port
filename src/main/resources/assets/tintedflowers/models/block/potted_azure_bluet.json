@@ -1,0 +1,7 @@
+{
+  "parent": "tintedflowers:block/potted_layers",
+  "textures": {
+    "cross": "tintedflowers:block/azure_bluet_flower",
+    "tint": "tintedflowers:block/azure_bluet_tint"
+  }
+}

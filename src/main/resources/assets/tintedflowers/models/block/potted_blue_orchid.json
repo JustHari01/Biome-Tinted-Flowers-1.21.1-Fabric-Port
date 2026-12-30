@@ -1,0 +1,7 @@
+{
+  "parent": "tintedflowers:block/potted_layers",
+  "textures": {
+    "cross": "tintedflowers:block/blue_orchid_flower",
+    "tint": "tintedflowers:block/blue_orchid_tint"
+  }
+}

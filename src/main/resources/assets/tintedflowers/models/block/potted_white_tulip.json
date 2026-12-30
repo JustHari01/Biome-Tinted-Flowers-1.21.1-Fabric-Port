@@ -1,0 +1,7 @@
+{
+  "parent": "tintedflowers:block/potted_layers",
+  "textures": {
+    "cross": "tintedflowers:block/white_tulip_flower",
+    "tint": "tintedflowers:block/white_tulip_tint"
+  }
+}

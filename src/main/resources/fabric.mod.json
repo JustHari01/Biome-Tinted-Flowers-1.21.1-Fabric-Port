@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "tintedflowers",
+  "version": "${version}",
+  "name": "Biome Tinted Flowers (Unofficial)",
+  "description": "Adds biome tint to the stems and leaves of flowers!",
+  "authors": [
+    "Hecco"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/biome-tinted-flowers",
+    "sources": "https://github.com/JustHari01/Biome-Tinted-Flowers-1.21.1-Fabric-Port"
+  },
+  "license": "MIT",
+  "icon": "assets/tintedflowers/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.hecco.tintedflowers.BiomeTintedFlowers"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {},
+  "contributors": [
+    "JustHari01"
+  ]
+}
