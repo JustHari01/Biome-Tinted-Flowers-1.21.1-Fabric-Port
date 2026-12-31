@@ -10,4 +10,3 @@ Stems and leaves use local foliage colors. This version adds separate torchflowe
 
 Use Java 21 and Gradle 8.14.3. Run gradle -b check.gradle clean runClient to test all 30 block color providers before the game window opens. Run gradle clean build separately to make the release. Run python verify_assets.py with the local 1.21.1 client jar path as its argument to check the release resources. Tests cover simulated biome colors and static assets. In-game rendering and shader compatibility are unverified.
 
-This unofficial port was developed with AI assistance.
